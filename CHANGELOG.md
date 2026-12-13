@@ -1,5 +1,9 @@
 # Terawatt Tactics changelog
 
+## 0.8.1 · 2026-12-13
+
+- Added English and German publisher and privacy information on the start screen and below the turn controls. Save data and gameplay are unchanged.
+
 ## 0.8.0 · Preview · 2026-12-13
 
 First repository package for the German scenario. This version label identifies the package and does not imply a published Git tag.
