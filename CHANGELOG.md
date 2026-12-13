@@ -1,5 +1,12 @@
 # Terawatt Tactics changelog
 
+## 0.9.0 · 2026-12-13
+
+- Added Denmark, mainland Spain, Poland and Austria to the bilingual country picker.
+- Separated saves and scores by country. Kept Germany’s existing storage key.
+- Added regional maps, daily profiles, storage, retirements and national budgets. See [scenario notes](SCENARIOS.md).
+- Added automated full campaign checks for both modes in all five countries.
+
 ## 0.8.1 · 2026-12-13
 
 - Added English and German publisher and privacy information on the start screen and below the turn controls. Save data and gameplay are unchanged.

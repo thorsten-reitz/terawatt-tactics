@@ -1,8 +1,22 @@
 # Data, attribution and release checks
 
-The game embeds its German scenario in [index.html](index.html). The [MIT licence](LICENSE) covers the original game code. Third-party data retains its own terms. The links below document the sources identified in the prototype. Several links point to evolving datasets. The original extraction scripts, download dates and exact upstream revisions are not available in this package.
+The game embeds all five scenarios in [index.html](index.html). The [MIT licence](LICENSE) covers the original game code. Third-party data retains its own terms. The links below document the sources identified in the prototype. Several links point to evolving datasets. The original extraction scripts, download dates and exact upstream revisions are not available in this package.
 
 **Before public redistribution**, resolve the grid and boundary questions below and record the applicable attribution and reuse terms for the German statistical extracts. This also matters for the map shown in the screenshots. The game works offline, so publishing the HTML distributes the embedded data.
+
+## Additional countries in 0.9.0
+
+Data processed on 13 December 2026. The input manifest in [tools](tools/input-sha256.txt) records checksums for the offline conversion script. The source downloads are excluded. [Scenario notes](SCENARIOS.md) distinguish calibration from assumptions.
+
+- DK boundaries from [DAGI](https://github.com/ok-dk/dagi), Geodatastyrelsen & Danske Kommuner, FOT 2014-02-13, 1:500,000. Review applicable reuse terms.
+- AT districts from [Flooh Perlot](https://github.com/ginseng666/GeoJSON-TopoJSON-Austria), Statistik Austria, January 2021, simplified 95% file, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Austrian annual consumption from [E-Control 2025 electricity balance](https://www.e-control.at/documents/d/guest/e-control-statistikbroschuere-2026-pdf#page=32).
+- PL powiats from [ppatrzyk/polska-geojson](https://github.com/ppatrzyk/polska-geojson), GUGiK PRG, simplified powiaty-min extract. Check upstream terms.
+- ES provinces and regional assignment from [Natural Earth](https://www.naturalearthdata.com/), public domain Admin 1, 1:10m. All boundary sets simplified further, retaining exterior rings. Islands and small features may be omitted.
+- [GeoNames cities500](https://download.geonames.org/export/dump/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), city labels and local population weights. See GridKit and WRI below for transmission and historical plant locations. The same grid rights issue applies to all five countries.
+- [Fraunhofer ISE Energy-Charts](https://api.energy-charts.info/) public_power for DK, ES, AT and PL in 2023–25. Values grouped by day, normalized, capped and rounded. Check dataset-specific terms and underlying provider attribution before publishing. National installed capacities are rounded and adapted from available installed_power, [Eurostat capacity](https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table) and scenario estimates.
+- [Eurostat GDP](https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table), B1GQ, CP_MEUR, 2025. [Our World in Data Energy](https://github.com/owid/energy-data) used for annual demand and hydro reference values. Check original providers for derived series.
+
+## Germany and shared datasets
 
 ## Embedded maps and site records
 

@@ -6,6 +6,22 @@ You have 30 years to run Germany’s energy transition. Build generation, move e
 
 [Download the standalone game](https://github.com/thorsten-reitz/terawatt-tactics/raw/refs/heads/main/index.html) · [Simulation guide](SIMULATION.md) · [Data and attribution](DATA-SOURCES.md) · [Changes](CHANGELOG.md)
 
+![Country selection](screenshots/countries.jpg)
+
+## Five campaigns · 0.9.0
+
+Choose one country before starting. Open **Game** to switch. Each country keeps its own autosave, named checkpoints and two leaderboards. Existing 0.8.1 saves remain under Germany at the same browser origin. The language preference applies across countries.
+
+| Country | Local areas | Opening challenge |
+| --- | ---: | --- |
+| Germany | 434 | Carry northern wind south as lignite retires. |
+| Denmark | 98 | Balance wind swings across the Great Belt. |
+| Spain (mainland) | 47 | Store midday solar and replace retiring nuclear units. |
+| Poland | 380 | Replace coal while connecting Baltic wind to inland demand. |
+| Austria | 116 | Balance winter demand with seasonal hydro and Alpine storage. |
+
+[View Austria](screenshots/austria.jpg) · [Scenario assumptions](SCENARIOS.md)
+
 ![Germany in January 2027 with the Oldenburg district selected, transmission routes and project options](screenshots/gameplay.jpg)
 
 ## Play
@@ -41,10 +57,12 @@ The game keeps autosaves, named checkpoints, preferences and scores in browser l
 
 Edit the HTML, CSS and JavaScript in `index.html` directly. The SVGs in [assets](assets) are reusable artwork. Keep the inline artwork in sync when changing the brand. Check a new game in both languages and modes, start a project, advance a month and reload a checkpoint.
 
+Run `node tests/campaigns.cjs` with Node.js 22 or newer to check all ten campaigns. This optional test runs the embedded engine against a minimal browser stub.
+
 After reviewing [third-party data terms](DATA-SOURCES.md), the repository root can be served as a static site. For GitHub Pages, select **Settings → Pages → Deploy from a branch → main → / (root)**.
 
 ## Scope and licence
 
-Germany is the first scenario. The game models electricity demand, including assumed electrification of transport, heating and industry. Winning does not establish economy-wide carbon neutrality. All outcomes are educational scenarios.
+The game models electricity demand, including assumed electrification of transport, heating and industry. Winning does not establish economy-wide carbon neutrality. All outcomes are educational scenarios.
 
 The original game code uses the [MIT licence](LICENSE). Third-party datasets have separate terms. See [DATA-SOURCES.md](DATA-SOURCES.md) for attribution and unresolved redistribution questions.

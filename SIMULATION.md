@@ -1,6 +1,8 @@
 # How Terawatt Tactics works
 
-The Germany scenario starts in January 2027 and runs through December 2056. The player acts once a month. The simulation settles electricity use in four six-hour blocks per day. The main dashboard previews the current month. Only settled days count toward the winning streak.
+All five scenarios start in January 2027 and run through December 2056. The player acts once a month. The simulation settles electricity use in four six-hour blocks per day. The main dashboard previews the current month. Only settled days count toward the winning streak.
+
+The following describes Germany and the shared mechanics. [Scenario differences](SCENARIOS.md) cover the four additional countries, including their demand curves, historical profiles and backup rules.
 
 ## From demand to dispatch
 
