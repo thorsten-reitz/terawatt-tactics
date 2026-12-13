@@ -27,6 +27,25 @@ function checks(){
   document.getElementById('saveName').value=trip?'Fast':'Regular'
   named()
   advance(1,1)
+  tab=3;render()
+  const before=JSON.stringify(s), modal=()=>document.getElementById('dlg').innerHTML
+  function trigger(el,expr){
+   let content=document.getElementById(el).innerHTML
+   assert(content.includes('onclick="'+expr+'"'))
+   // Inline event handlers see the button's id before the selected district.
+   const id=''
+   eval(expr)
+   assert(modal().includes('Replay the past'))
+  }
+  trigger('head','replay()')
+  assert(modal().includes(dotLabel(id)))
+  homeId=(id+1)%districts.length
+  trigger('head','replay()')
+  assert(modal().includes(dotLabel(homeId)))
+  trigger('side','replaySelected()')
+  assert(modal().includes(dotLabel(id)))
+  assert.equal(JSON.stringify(s),before)
+  assert.equal(tab,3)
   restore(db.saves[0])
   assert.equal(s.t,0)
   assert.equal(s.trip,trip)
@@ -34,6 +53,15 @@ function checks(){
   advance(360,1)
   assert(s.winDay&&s.t<=360&&s.streak===365)
   assert(Number.isFinite(score()))
+  const final=JSON.stringify(s)
+  replay(id,0);assert.equal(historyMonth,0)
+  assert(modal().includes('less fossil backup'))
+  replay(id,13);assert.equal(historyMonth,13)
+  replay(id,s.t-1);assert.equal(historyMonth,s.t-1)
+  assert.equal(JSON.stringify(s),final)
+  layer=4;locate()
+  const map=document.getElementById('map').innerHTML
+  assert(map.includes('class="coverage"')&&!map.includes('data-p='))
   ranking(trip)
   console.log(CC,trip?'Power Trip':'Campaign',s.t,'months',score(),'points')
  }

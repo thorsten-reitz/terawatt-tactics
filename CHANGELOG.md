@@ -1,5 +1,12 @@
 # Terawatt Tactics changelog
 
+## 0.9.1 · 2026-12-13
+
+- Fixed Replay from the header and System. Header Replay prefers the pinned district. System uses the current selection. Both unlock after the first settled month.
+- Moved Legal & Privacy next to Settings. It remains available on the start screen.
+- Added collision checks for map labels. Resilience prioritizes district percentages and hides project and station markers. Other project layers show counts where space permits.
+- Added regression tests for replay selection, campaign integrity and resilience labels.
+
 ## 0.9.0 · 2026-12-13
 
 - Added Denmark, mainland Spain, Poland and Austria to the bilingual country picker.

@@ -8,7 +8,7 @@ You have 30 years to run Germany’s energy transition. Build generation, move e
 
 ![Country selection](screenshots/countries.jpg)
 
-## Five campaigns · 0.9.0
+## Five campaigns · 0.9.1
 
 Choose one country before starting. Open **Game** to switch. Each country keeps its own autosave, named checkpoints and two leaderboards. Existing 0.8.1 saves remain under Germany at the same browser origin. The language preference applies across countries.
 
@@ -49,7 +49,7 @@ Create a named checkpoint before expanding a congested district. Try a local gri
 
 ## Saves and privacy
 
-Open **Legal & Privacy** or **Impressum & Datenschutz** from the start screen or below the turn controls for publisher details, hosting information and deletion instructions. Contact [info@playterawatt.com](mailto:info@playterawatt.com).
+Open **Legal & Privacy** or **Impressum & Datenschutz** from the start screen or in the header beside Settings for publisher details, hosting information and deletion instructions. Contact [info@playterawatt.com](mailto:info@playterawatt.com).
 
 The game keeps autosaves, named checkpoints, preferences and scores in browser local storage. Use the same browser profile and address to return. Moving the file, switching to a hosted site or clearing site data can make saves unavailable. Local file storage behaviour varies by browser. The JSON download is a snapshot for inspection. This release has no JSON import interface.
 
